@@ -1,0 +1,13 @@
+build/
+.vs/
+x64/
+*.user
+*.aps
+*.pdb
+*.ilk
+*.obj
+*.log
+*.tlog
+*.sys
+*.cer
+*.exe
